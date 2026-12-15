@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "hireroger",
+      "name": "hire-roger",
       "source": "./",
       "description": "Roger runs outbound sales. Connect it to find and enrich leads, build and launch outbound campaigns, and triage and answer replies, all from your agent."
     }
