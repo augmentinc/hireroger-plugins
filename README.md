@@ -43,8 +43,8 @@ profiles) and, for campaigns built on a company's LinkedIn followers, Followerli
 AnyMailFinder and checked with MillionVerifier. Customers also add their own contacts.
 
 **Removal.** To be removed, email support@hireroger.com. We add you to one do-not-contact list shared across every Roger
-account: Roger's search and enrich tools leave you out for every customer, and we remove you by hand from every
-customer's imports and sending.
+account: Roger's search and enrich tools leave you out for every customer, no customer's import or campaign can add you,
+and every email Roger sends, from any account, is checked against the list first.
 
 **Opt-outs.** Campaign emails carry a one-click unsubscribe (List-Unsubscribe). When someone unsubscribes, or replies by
 email or on LinkedIn asking to stop, Roger stops every message to them from that customer and adds them to that
