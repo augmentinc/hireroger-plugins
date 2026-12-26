@@ -17,8 +17,9 @@ and company, a result to quote) goes in as a [placeholder]. Don't ask about tone
 ## The rules
 
 1. One person, one subject. Use their first name.
-2. Open with them: their company, what they just did, or the problem people in their seat usually have. Not with who
-   the sender is, and not with "I hope this finds you well".
+2. Open with them: their company, what they just did, or the problem people in their seat usually have. "I saw that ..."
+   stands there only for something the person told you or you looked up; else open with the problem. Not with who the
+   sender is, and not with "I hope this finds you well".
 3. Say what is offered in plain words, with one fact that makes it believable. Use only facts the person gave you; where
    the email needs one they didn't give, put a [placeholder] and say what belongs there. No "leading", "world-class",
    "best-in-class".

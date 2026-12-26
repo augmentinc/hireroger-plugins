@@ -38,8 +38,8 @@ description: "Set up, launch and change your email and LinkedIn campaigns in Rog
   step), read a few with the user, then `action_preview` and `sequences_approve`. Approving sends real emails and
   LinkedIn messages.
 - If the campaign auto-sends, adding contacts or starting it reaches inboxes without another step; say so first.
-- Sending and spending wait for a person's approval in Roger unless an owner or admin has set a standing rule for this
-  connection; share the `reviewUrl` and pick up the result with `operation_wait`.
+- Sending to real people waits for a person's approval in Roger, and so does spending credits, unless an owner or admin
+  lets this connection run lead searches on its own; share the `reviewUrl` and pick up the result with `operation_wait`.
 
 ## Run and adjust
 - Results: `campaign_get` with stats; to judge them, follow outreach-check. Replies are handled with answer-a-reply.

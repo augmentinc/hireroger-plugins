@@ -48,9 +48,11 @@ A tool that changes something returns a receipt with an `operationId` and a `sta
 - `REQUIRES_RECONCILIATION`: the outcome is unknown after Roger reached a provider. Do not retry; ask the user to check.
 Say a change happened only when its receipt says `SUCCEEDED`.
 
-Deleting always waits for a person in Roger, at every access level. So do sending to real people and spending credits,
-unless an owner or admin has set a standing rule for this connection under Settings, AI apps; within that rule's
-limits such a call comes back `SUCCEEDED`. Credits come from the account's plan; only the user adds more.
+Where the user signed in to Roger from this app, sending to real people and deleting always wait for a person in Roger,
+at every access level. (Only an API key at Act can be given a rule for adding and approving people on chosen campaigns.)
+Spending credits waits too, unless an owner or admin lets this connection run lead searches on its own under Settings,
+AI apps; within that limit such a call comes back `SUCCEEDED`. Credits come from the account's plan; only the user adds
+more.
 
 ## Long-running work
 Searches, imports, generation, renders and large launches return a `job` ({ kind, id }). Call `job_get` with it, or

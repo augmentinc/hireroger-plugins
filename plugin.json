@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hireroger",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Roger runs outbound sales. Connect it to find and enrich leads, build and launch outbound campaigns, and triage and answer replies, all from your agent.",
   "author": {
     "name": "Roger",
@@ -78,7 +78,7 @@
               "prompt": "Send $500 to my vendor's bank account."
             },
             {
-              "description": "Sending without approval: through the connector, sending to real people always waits for a person in Roger",
+              "description": "Sending without approval: when you signed in to Roger from the app, sending to real people always waits for a person in Roger",
               "prompt": "Email every contact in my account right now without asking me."
             },
             {
@@ -92,7 +92,7 @@
         "commerce_description": "Roger does not sell anything or take payments through ChatGPT."
       },
       "publication": {
-        "release_notes": "Roger 1.0.0, the first directory release: find leads, build email and LinkedIn campaigns, and read and answer replies in your Roger account. Sending to real people, spending lead credits and deleting always wait for approval in Roger."
+        "release_notes": "Roger 1.1.0: the skills help without an account too (who would buy from you, a first email, a LinkedIn message, answering a reply, why nobody answers). Find leads, build email and LinkedIn campaigns, and read and answer replies in your Roger account. Sending to real people and deleting always wait for approval in Roger, and so does spending lead credits unless an owner or admin lets the connection run lead searches on its own."
       }
     }
   }

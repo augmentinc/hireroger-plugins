@@ -32,9 +32,8 @@ packs and campaigns) to Claude, so they only come into play once your Roger acco
 
 ## Where the writing rules come from
 
-The rules for emails and LinkedIn messages come from what our customers sent through Roger in 2026, which was several
-hundred thousand first emails and as many LinkedIn invitations, compared inside the same campaigns. First LinkedIn
-messages that ended on their question got more interested answers than those that went on after it, for example, and a
+The rules for emails and LinkedIn messages come from what our customers sent through Roger in 2026, first emails and
+LinkedIn invitations, compared inside the same campaigns. First LinkedIn messages that ended on their question got more interested answers than those that went on after it, for example, and a
 note on the connection request brought no extra yeses, so the skills write that way.
 
 ## What works without an account, and what needs a plan
@@ -46,21 +45,22 @@ note on the connection request brought no extra yeses, so the skills write that 
   include email addresses or phone numbers.
 - With a Roger plan, Roger also finds the email addresses of the people you pick, writes and sends your email and
   LinkedIn campaigns, and reads and answers replies. Sending to real people and deleting always wait for your approval
-  in Roger, and so does spending lead credits, unless an owner or admin of your account has set a standing rule for
-  the connection.
+  in Roger, and so does spending lead credits, unless an owner or admin of your account lets the connection run lead
+  searches on its own.
 
 ## Install
 
-- In Claude on the web, on the desktop and in Cowork, add the plugin from the directory. On the plugin's page you can
-  then add the Hire Roger connector under Connectors and sign in to Roger, or make an account there.
+- In Claude on the web, on the desktop and in Cowork, open Plugins, choose Add, then Add marketplace, and enter
+  `augmentinc/hireroger-plugins`. Once the plugin is listed in Claude's directory you can add it from there. On the
+  plugin's page you can then add the Hire Roger connector under Connectors and sign in to Roger, or make an account.
 - In Claude Code, run `/plugin marketplace add augmentinc/hireroger-plugins` and then
   `/plugin install hire-roger@hireroger`. When you want the connector as well, run `/mcp` and sign in to Roger.
 
 ## What data goes where
 
 The plugin runs no code and fetches nothing, because it holds only the skills, which are instructions that Claude
-reads, and the address of Roger's server, https://mcp.hireroger.com/mcp/directory. Until you connect that server,
-nothing leaves Claude because of this plugin. Once it is connected, Claude sends Roger what a tool needs and nothing
+reads, and the address of Roger's server, https://mcp.hireroger.com/mcp/directory. Until you sign in there, the server
+gets nothing from your chats; Claude may only ask it how to sign in. Once it is connected, Claude sends Roger what a tool needs and nothing
 else: for a search, the words of the search, such as a job title, a kind of company and a place, go to
 mcp.hireroger.com. Roger keeps the words of the searches that an account without a plan makes in that account, but not
 the people they found. With a Roger plan, Claude also sends Roger what you ask it to read or change in your account,
@@ -78,8 +78,7 @@ AnyMailFinder and checked with MillionVerifier. Customers also add their own con
 account, and every campaign email Roger sends (first emails and follow-ups), from any account, is checked against the
 list before it goes out.
 
-**Opt-outs.** Campaign emails carry a one-click unsubscribe (List-Unsubscribe). When someone unsubscribes, or replies by
-email or on LinkedIn asking to stop, Roger stops every message to them from that customer and adds them to that
+**Opt-outs.** When someone unsubscribes, or asks to stop in a reply by email or on LinkedIn, Roger stops every message to them from that customer and adds them to that
 customer's do-not-contact list, which later campaigns skip.
 
 **Legal basis.** We hold business contact details under legitimate interests, for relevant business-to-business

@@ -14,8 +14,8 @@ plans page. Pass that on as it is, without describing plans or prices.
 ## Spending lead credits
 - `whoami` shows the plan and its usage limits. `action_preview` shows what a call would cost before `leads_find`,
   `contacts_import` or `contact_email_reveal`; tell the user before a large run.
-- Spending credits waits for a person's approval in Roger, unless an owner or admin has set a standing rule for this
-  connection: give the user the `reviewUrl` from the receipt, then pick up the result with `operation_wait`.
+- Spending credits waits for a person's approval in Roger, unless an owner or admin lets this connection run lead
+  searches on its own: give the user the `reviewUrl` from the receipt, then pick up the result with `operation_wait`.
 - `leads_find` finds the best people for a role at each listed company (up to 20 per company), with contact details
   where Roger finds them; `contacts_import` imports a list of people (each with a first name and an email, LinkedIn URL
   or company website) or CSV text and fills in what is missing. Both run as a job: follow it with `job_get`, then save
