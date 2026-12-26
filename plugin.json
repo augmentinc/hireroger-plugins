@@ -18,6 +18,7 @@
     "linkedin",
     "mcp"
   ],
+  "skills": "./plugins/hire-roger/skills/",
   "extensions": {
     "com.openai": {
       "interface": {

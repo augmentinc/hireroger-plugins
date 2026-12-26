@@ -1,0 +1,30 @@
+{
+  "name": "hire-roger",
+  "displayName": "Find Leads & Write Cold Emails by Hire Roger",
+  "version": "1.0.0",
+  "description": "Find leads and the prospects who decide, write a cold email, a LinkedIn invitation and its first message, answer a prospect's reply and find out why your outreach gets no answers. Without an account it does the thinking and the writing; with the Hire Roger connector it also finds real people, and with a Roger plan it works as your AI SDR, finding emails, sending the follow-ups and answering replies.",
+  "author": {
+    "name": "Hire Roger",
+    "url": "https://www.hireroger.com"
+  },
+  "homepage": "https://www.hireroger.com/docs/mcp",
+  "repository": "https://github.com/augmentinc/hireroger-plugins",
+  "license": "MIT",
+  "keywords": [
+    "leads",
+    "prospects",
+    "lead-generation",
+    "prospecting",
+    "cold-email",
+    "linkedin",
+    "outreach",
+    "follow-up",
+    "ai-sdr",
+    "sales"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://www.hireroger.com/docs/mcp",
+  "supportUrl": "https://www.hireroger.com/docs/mcp",
+  "privacyPolicyUrl": "https://www.hireroger.com/privacy",
+  "termsOfServiceUrl": "https://www.hireroger.com/terms"
+}

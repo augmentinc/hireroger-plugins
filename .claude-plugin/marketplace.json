@@ -1,17 +1,17 @@
 {
   "name": "hireroger",
   "owner": {
-    "name": "Roger",
-    "url": "https://hireroger.com"
+    "name": "Hire Roger",
+    "url": "https://www.hireroger.com"
   },
   "metadata": {
-    "description": "Roger: outbound sales for AI agents."
+    "description": "Hire Roger's plugins: finding leads, cold email, LinkedIn outreach and answering replies in Claude."
   },
   "plugins": [
     {
       "name": "hire-roger",
-      "source": "./",
-      "description": "Roger runs outbound sales. Connect it to find and enrich leads, build and launch outbound campaigns, and triage and answer replies, all from your agent."
+      "source": "./plugins/hire-roger",
+      "description": "Find leads and the prospects who decide, write a cold email, a LinkedIn invitation and its first message, answer a prospect's reply and find out why your outreach gets no answers."
     }
   ]
 }
