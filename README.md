@@ -8,7 +8,7 @@ without an account and what data goes where.
 In Claude Code you install it by adding this repository as a marketplace:
 
 ```
-/plugin marketplace add augmentinc/hireroger-plugins
+/plugin marketplace add hireroger/hireroger-plugins
 /plugin install hire-roger@hireroger
 ```
 

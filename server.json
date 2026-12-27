@@ -4,7 +4,7 @@
   "description": "Find leads & decision makers, write cold emails & LinkedIn messages: your AI SDR for prospecting.",
   "title": "Leads & Outreach by Hire Roger",
   "repository": {
-    "url": "https://github.com/augmentinc/hireroger-plugins",
+    "url": "https://github.com/hireroger/hireroger-plugins",
     "source": "github"
   },
   "version": "1.1.1",

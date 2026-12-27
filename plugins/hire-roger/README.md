@@ -51,9 +51,9 @@ note on the connection request brought no extra yeses, so the skills write that 
 ## Install
 
 - In Claude on the web, on the desktop and in Cowork, open Plugins, choose Add, then Add marketplace, and enter
-  `augmentinc/hireroger-plugins`. Once the plugin is listed in Claude's directory you can add it from there. On the
+  `hireroger/hireroger-plugins`. Once the plugin is listed in Claude's directory you can add it from there. On the
   plugin's page you can then add the Hire Roger connector under Connectors and sign in to Roger, or make an account.
-- In Claude Code, run `/plugin marketplace add augmentinc/hireroger-plugins` and then
+- In Claude Code, run `/plugin marketplace add hireroger/hireroger-plugins` and then
   `/plugin install hire-roger@hireroger`. When you want the connector as well, run `/mcp` and sign in to Roger.
 
 ## What data goes where

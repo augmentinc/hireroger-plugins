@@ -8,7 +8,7 @@
     "url": "https://hireroger.com"
   },
   "homepage": "https://www.hireroger.com/docs/mcp",
-  "repository": "https://github.com/augmentinc/hireroger-plugins",
+  "repository": "https://github.com/hireroger/hireroger-plugins",
   "license": "MIT",
   "keywords": [
     "sales",
