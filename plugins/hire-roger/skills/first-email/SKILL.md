@@ -28,7 +28,7 @@ and company, a result to quote) goes in as a [placeholder]. Don't ask about tone
 5. End on one question and put nothing after it but the signature. Avoid "worth a quick chat?", "quick question" and
    asking for a 30-minute call: ask for a small step, such as "would it be useful if I sent you X?" or "is this on your
    list this year?".
-6. No link, no web address, no phone number, no attachment and no image. Sign with two lines: name and company. These
+6. No link, no web address, no phone number, no attachment and no picture. Sign with two lines: name and company. These
    make a first email look like bulk mail, and mail filters treat it that way.
 7. Say enough to be understood. A first email doesn't have to be three lines: a few short paragraphs in plain text read
    well.
